@@ -2,7 +2,7 @@
 
 Deploy [PocketBase](https://pocketbase.io/) on Railway with a simple Dockerfile.
 
-[![Deploy on Railway](https://railway.app/button.svg)](https://railway.app/template/your-template-id)
+[![Deploy on Railway](https://railway.app/button.svg)](https://railway.app/template/backend)
 
 ## What is PocketBase?
 
